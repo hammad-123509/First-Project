@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Department of Data Science | Superior University</title>
+    <style>
+    body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f5f0ff;
+}
+
+
+/* HEADER */
+.header {
+    background-color: #b683c4;
+    padding: 25px;
+}
+
+/* FLEX CONTAINER */
+.header-content {
+    display: flex;
+    align-items: center;      /* vertical center */
+    justify-content: center;  /* center whole content */
+    gap: 25px;                /* space between logo & text */
+}
+
+/* LOGO STYLE */
+.logo {
+    width: 120px;
+    height: auto;
+}
+
+/* TEXT COLOR */
+.header-text h1,
+.header-text h2 {
+    color: white;
+    margin: 5px 0;
+}
+
+
+/* NAVIGATION */
+.nav {
+    background-color: #5f115f;
+    text-align: center;
+    padding: 12px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: #ffd700;
+}
+
+/* HERO */
+.hero {
+    background-color: #761492;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background-color: white;
+    color: #6a0dad;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #e0d4ff;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px;
+    text-align: center;
+    background-color: white;
+}
+
+.light {
+    background-color: #f0e6ff;
+}
+
+/* CURVED BOXES */
+.box {
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 70%;
+    border-radius: 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* HOVER ANIMATION */
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 18px rgba(0,0,0,0.2);
+}
+
+/* FORM */
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #4b0082;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+/*  ADMISSIONS DARK SECTION */
+
+.dark-section {
+    background-color: #761492;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section-title {
+    color: white;
+    margin-bottom: 50px;
+    font-size: 32px;
+}
+
+/* BOX STYLE */
+.admission-box {
+    background-color: #dbb9f4;
+    width: 85%;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    transition: 0.3s;
+    color: white;
+}
+
+.admission-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+}
+
+/* REQUIREMENTS LIST */
+.req-list {
+    list-style-type: disc;
+    text-align: left;
+    margin-top: 20px;
+    padding-left: 40px;
+    font-size: 18px;
+}
+
+/* TABLE DESIGN */
+.admission-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.admission-table th {
+    background-color: #2f0037;
+    color: white;
+    padding: 15px;
+}
+
+.admission-table td {
+    padding: 15px;
+    color: #2d0036;
+}
+
+.admission-table tr:nth-child(even) {
+    background-color: #f3e6ff;
+}
+
+.admission-table tr:hover {
+    background-color: #e0ccff;
+}
+
+/* LOGO */
+
+.logo {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+/*  FACULTY IMAGE STYLE */
+
+.faculty-box {
+    width: 60%;
+    padding-top: 30px;
+}
+
+.faculty-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid #761492;
+    transition: 0.3s;
+}
+
+/* Image hover effect */
+.faculty-box:hover .faculty-img {
+    transform: scale(1.1);
+    border-color: #9370DB;
+} 
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    
+    <div class="header-content">
+        <img src="images/download.png" alt="University Logo" class="logo">
+
+        <div class="header-text">
+            <h1>Superior University</h1>
+            <h2>Department of Data Science</h2>
+        </div>
+    </div>
+
+</div>
+
+
+
+<!-- NAVIGATION -->
+<div class="nav">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Programs</a>
+    <a href="#">Faculty</a>
+    <a href="#">Research</a>
+    <a href="#">Admissions</a>
+    <a href="#">Contact</a>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Welcome to the Department of Data Science</h1>
+    <p>Empowering innovation and excellence in technology.</p>
+    <button class="btn">Explore Programs</button>
+</div>
+
+<!-- ABOUT -->
+<div class="section">
+    <h2>About Department</h2>
+
+    <div class="box">
+        <p>
+            The Department of Data Science provides quality education in AI,
+            Machine Learning, Cyber Security and modern technologies.
+            We focus on practical skills and research excellence.
+        </p>
+    </div>
+
+    <div class="box">
+        <h3>Our Vision</h3>
+        <p>To become a leading computing department in Pakistan.</p>
+    </div>
+
+    <div class="box">
+        <h3>Our Mission</h3>
+        <p>To produce ethical, skilled and industry-ready professionals.</p>
+    </div>
+</div>
+
+<!-- PROGRAMS -->
+<div class="section light">
+    <h2>Programs Offered</h2>
+
+    <div class="box">
+        <h3>BS Data Science</h3>
+        <p>4-year undergraduate degree program.</p>
+    </div>
+
+    <div class="box">
+        <h3>MS Data Science</h3>
+        <p>Advanced specialization and research program.</p>
+    </div>
+
+    <div class="box">
+        <h3>PhD Data Science</h3>
+        <p>Doctoral research in modern computing fields.</p>
+    </div>
+</div>
+
+<!-- FACULTY -->
+<div class="section">
+    <h2>Our Faculty</h2>
+
+    <div class="box faculty-box">
+        <img src="c:\Users\Hammad Rashid\Desktop\BS DaTA SCIEnCE DEPARTMENT\images\Dr.-Tehreem-Masoods-Image.webp" class="faculty-img">
+        <h3>Prof. DR. Tehreem Masood</h3>
+        <p>Head of Department</p>
+    </div>
+
+    <div class="box faculty-box">
+        <img src="images/WhatsApp Image 2026-02-16 at 12.06.38 AM.jpeg" class="faculty-img">
+        <h3>Prof. Abdullah tanweer</h3>
+        <p>Associate Professor</p>
+    </div>
+
+    <div class="box faculty-box">
+        <img src="c:\Users\Hammad Rashid\Desktop\BS DaTA SCIEnCE DEPARTMENT\images\image.png" class="faculty-img">
+        <h3>Prof. Usman Khan</h3>
+        <p>Assistant Professor</p>
+    </div>
+</div>
+
+<!-- RESEARCH -->
+<div class="section light">
+    <h2>Research Areas</h2>
+
+    <div class="box">Artificial Intelligence</div>
+    <div class="box">Machine Learning</div>
+    <div class="box">Cyber Security</div>
+    <div class="box">Cloud Computing</div>
+    <div class="box">Big Data Analytics</div>
+</div>
+
+<!-- ADMISSIONS -->
+<div class="dark-section">
+
+    <h2 class="section-title">Admissions</h2>
+
+    <div class="admission-box">
+        <h3>Admission Requirements</h3>
+        <ul class="req-list">
+            <li>Completed Application Form</li>
+            <li>Academic Transcripts</li>
+            <li>Entrance Examination</li>
+            <li>Interview (For Graduate Programs)</li>
+        </ul>
+    </div>
+
+    <div class="admission-box">
+        <h3>Important Dates</h3>
+
+        <table class="admission-table">
+            <tr>
+                <th>Event</th>
+                <th>Date</th>
+            </tr>
+            <tr>
+                <td>Application Opens</td>
+                <td>March 1</td>
+            </tr>
+            <tr>
+                <td>Application Deadline</td>
+                <td>June 30</td>
+            </tr>
+            <tr>
+                <td>Entrance Test</td>
+                <td>July 15</td>
+            </tr>
+            <tr>
+                <td>Semester Begins</td>
+                <td>September 1</td>
+            </tr>
+        </table>
+
+    </div>
+
+</div>
+
+<!-- CONTACT -->
+<div class="section light">
+    <h2>Contact Us</h2>
+
+    <div class="box">
+        <form>
+            <input type="text" placeholder="Full Name"><br><br>
+            <input type="email" placeholder="Email"><br><br>
+            <textarea rows="5" placeholder="Your Message"></textarea><br><br>
+            <button class="btn">Submit</button>
+        </form>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>Department of Data Science - Superior University</p>
+    <p>Gold Campus Lahore, Pakistan</p>
+    <p>© 2026 All Rights Reserved</p>
+</div>
+
+</body>
+</html>
